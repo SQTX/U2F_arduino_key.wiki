@@ -1,5 +1,3 @@
-# Contents
-
 1. [Introduction to Documentation - **Home**](#home)
 2. [Documentation Table of Contents - **Contents**](#contents)
 3. [Electronic Circuit Creation Diagram with Description - **Circuit**](#circuit)
