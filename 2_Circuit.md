@@ -58,4 +58,4 @@ a built-in RC filter. \
 
 The final connection of the button to pin D7 is optional, but changing it will require 
 adjustments in the software configuration. \
-Learn more about this [here](#configuration).
+Learn more about this [here](https://github.com/SQTX/U2F_arduino_key/wiki/4_Configuration).
