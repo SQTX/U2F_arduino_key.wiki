@@ -3,5 +3,5 @@
 3. [Electronic Circuit Creation Diagram with Description - **2_Circuit**](https://github.com/SQTX/U2F_arduino_key/wiki/2_Circuit)
 4. [Software Installation Process Instructions - **3_Installation**](#installation)
 5. [Software Configuration Description - **4_Configuration**](#configuration)
-6. [Frequently Asked Questions - **5_FAQ**](#faq)
+6. [Frequently Asked Questions - **5_FAQ**](https://github.com/SQTX/U2F_arduino_key/wiki/5_FAQ)
 7. [List of Sources and Libraries Used in the Project - **6_Sources**](#sources)
